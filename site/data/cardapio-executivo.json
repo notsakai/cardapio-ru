@@ -1,7 +1,7 @@
 {
   "campus": "executivo",
   "campus_name": "Restaurante Executivo",
-  "generated_at": "2026-12-07T01:06:15-03:00",
+  "generated_at": "2026-12-07T19:19:41-03:00",
   "meals_order": [
     "principal"
   ],
@@ -10,8 +10,8 @@
   },
   "sources": [
     {
-      "file": "executivo-SEMANA-04-7-12-A-11-12.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-04-7-12-A-11-12.pdf"
+      "file": "executivo-SEMANA-04-7-12-A-11-12-1.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-04-7-12-A-11-12-1.pdf"
     }
   ],
   "days": {
@@ -27,7 +27,7 @@
         },
         {
           "label": "Guarnição",
-          "value": "Abobrinha cozida Bolinha de calabresa Batata gratinada Farofa com azeitona e pimentões Trigo / Glúten Alergênicos: Pimenta"
+          "value": "Abobrinha cozida Croquete de queijo Batata gratinada Farofa com azeitona e pimentões Trigo / Glúten Alergênicos: Pimenta"
         },
         {
           "label": "Acompanhamento",
@@ -51,7 +51,7 @@
         },
         {
           "label": "Guarnição",
-          "value": "Batonnet de cenoura Croquete de queijo Nhoque aomolho sugo Farofa de soja crocante Leite e derivados Suíno"
+          "value": "Batonnet de cenoura Bolinha de calabresa Nhoque aomolho sugo Farofa de soja crocante Leite e derivados Suíno"
         },
         {
           "label": "Acompanhamento",
