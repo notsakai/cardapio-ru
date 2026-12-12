@@ -1,7 +1,7 @@
 {
   "campus": "executivo",
   "campus_name": "Restaurante Executivo",
-  "generated_at": "2026-12-08T18:02:00-03:00",
+  "generated_at": "2026-12-12T04:25:00-03:00",
   "meals_order": [
     "principal"
   ],
@@ -10,8 +10,8 @@
   },
   "sources": [
     {
-      "file": "executivo-SEMANA-04-7-12-A-11-12-2.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-04-7-12-A-11-12-2.pdf"
+      "file": "executivo-SEMANA-01-14-12-A-18-12.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-01-14-12-A-18-12.pdf"
     }
   ],
   "days": {
@@ -132,6 +132,126 @@
         {
           "label": "Sobremesa",
           "value": "Delícia de abacaxi Gelatina diet Pudimde leite condensado Salada de frutas Oleaginosas"
+        }
+      ]
+    },
+    "2026-12-14": {
+      "principal": [
+        {
+          "label": "Salada",
+          "value": "Abobrinha ralada Pétalas de tomate e brócolis com ervas Salpicão de frango Tomate fatiado Molhos: pimenta, vinagrete e chipotle Trigo / Glúten Alergênicos: Pimenta"
+        },
+        {
+          "label": "Prato Principal",
+          "value": "Costelinha aomolho barbecue Frango grelhado Quibe de legumes com quinoa gratinado Tomate recheado com quinoa Trigo / Glúten Alergênicos: Pimenta"
+        },
+        {
+          "label": "Guarnição",
+          "value": "Batonnet de cenoura Tempuráde legumes Purê de batata Farofa acebolada Trigo / Glúten Alergênicos: Pimenta"
+        },
+        {
+          "label": "Acompanhamento",
+          "value": "Arroz branco Arroz integral Feijão carioca Feijão preto Trigo / Glúten Alergênicos: Pimenta"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Delícia de abacaxi Gelatina diet Pudim de leite condensado Salada de frutas Trigo / Glúten Alergênicos: Pimenta"
+        }
+      ]
+    },
+    "2026-12-15": {
+      "principal": [
+        {
+          "label": "Salada",
+          "value": "Beterraba com milho Tabule Salpicão de frango Tomate fatiado Molhos: pimenta, vinagrete e rosé Leite e derivados Suíno"
+        },
+        {
+          "label": "Prato Principal",
+          "value": "Peixe à delícia Frango grelhado Ovos mexidos com palmito Bolinho de feijão branco com couve Leite e derivados Suíno"
+        },
+        {
+          "label": "Guarnição",
+          "value": "ervilha Batata frita Rondele misto Farofa rica Leite e derivados Suíno"
+        },
+        {
+          "label": "Acompanhamento",
+          "value": "Arroz branco Arroz integral Feijão carioca Feijão preto Leite e derivados Suíno"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Banoffee Gelatina diet Pudim de chocolate Salada de frutas Leite e derivados Suíno"
+        }
+      ]
+    },
+    "2026-12-16": {
+      "principal": [
+        {
+          "label": "Salada",
+          "value": "Berinjela com pimentões Salada Caesar Salpicão de frango Tomate fatiado Molhos: pimenta, vinagrete e salsa Ovo Soja Cogumelo Mel"
+        },
+        {
+          "label": "Prato Principal",
+          "value": "Lombo suíno ao molho de laranja Frango grelhado Risoto de ervilha com queijo Refogado de ervilha, couve-flor e vagem Ovo Soja Cogumelo Mel"
+        },
+        {
+          "label": "Guarnição",
+          "value": "Abobrinha refogada Mandioca frita Fettuccine cacio e pepe Farofa de ovos Ovo Soja Cogumelo Mel"
+        },
+        {
+          "label": "Acompanhamento",
+          "value": "Arroz branco Arroz integral Feijão carioca Feijão preto Ovo Soja Cogumelo Mel"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Pavêde limão Gelatina diet Pudimde leite condensado Salada de frutas Ovo Soja Cogumelo Mel"
+        }
+      ]
+    },
+    "2026-12-17": {
+      "principal": [
+        {
+          "label": "Salada",
+          "value": "Picles de pepino Salada mexicana Abacate, tomate-cereja, milho, cebola roxa e salsinha Salpicão de frango Tomate fatiado Molhos: pimenta, vinagrete e ervas finas Amendoim Crustáceo"
+        },
+        {
+          "label": "Prato Principal",
+          "value": "Filé de peixe ao molho de castanha Frango grelhado Torta de legumes com soja gratinada Soja xadrez Amendoim Crustáceo"
+        },
+        {
+          "label": "Guarnição",
+          "value": "Mix de repolhos refogados Dadinho de tapioca Batata canoa assada Farofa de banana frita Amendoim Crustáceo"
+        },
+        {
+          "label": "Acompanhamento",
+          "value": "Arroz branco Arroz integral Feijão carioca com abóbora Feijão preto Amendoim Crustáceo"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Flan de goiaba Gelatina diet Pudimde leite condensado Salada de frutas Amendoim Crustáceo"
+        }
+      ]
+    },
+    "2026-12-18": {
+      "principal": [
+        {
+          "label": "Salada",
+          "value": "Abóbora ralada Salada colorida de quinoa Repolho roxo em tiras finas, cenoura ralada e pepino em cubos pequenos Salpicão de frango Tomate fatiado Molhos: pimenta, vinagrete e mostardae mel Oleaginosas"
+        },
+        {
+          "label": "Prato Principal",
+          "value": "Tilápia grelhada Feijoada Frango grelhado Omelete de vegetais Feijoada vegetariana Oleaginosas"
+        },
+        {
+          "label": "Guarnição",
+          "value": "Couve refogada Banana à milanesa Macarrão ao alho e óleo Farofa de soja crocante Oleaginosas"
+        },
+        {
+          "label": "Acompanhamento",
+          "value": "Arroz branco Arroz integral com cenoura Feijão carioca Feijão preto Oleaginosas"
+        },
+        {
+          "label": "Sobremesa",
+          "value": "Cheesecake de morango Gelatina diet Pudim de leite condensado Salada de frutas Oleaginosas"
         }
       ]
     }
