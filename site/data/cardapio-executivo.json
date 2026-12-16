@@ -1,7 +1,7 @@
 {
   "campus": "executivo",
   "campus_name": "Restaurante Executivo",
-  "generated_at": "2026-12-14T02:28:06-03:00",
+  "generated_at": "2026-12-16T01:00:25-03:00",
   "meals_order": [
     "principal"
   ],
@@ -10,8 +10,8 @@
   },
   "sources": [
     {
-      "file": "executivo-SEMANA-01-14-12-A-18-12.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-01-14-12-A-18-12.pdf"
+      "file": "executivo-SEMANA-01-14-12-A-18-12-2.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-01-14-12-A-18-12-2.pdf"
     }
   ],
   "days": {
@@ -47,7 +47,7 @@
         },
         {
           "label": "Prato Principal",
-          "value": "Peixe à delícia Frango grelhado Ovos mexidos com palmito Bolinho de feijão branco com couve Leite e derivados Suíno"
+          "value": "Peixe à delícia Frango grelhado Ovosassados ao sugo Bolinho de feijão branco com couve Leite e derivados Suíno"
         },
         {
           "label": "Guarnição",
@@ -75,7 +75,7 @@
         },
         {
           "label": "Guarnição",
-          "value": "Abobrinha refogada Mandioca frita Fettuccine cacio e pepe Farofa de ovos Ovo Soja Cogumelo Mel"
+          "value": "Abobrinha refogada Mandioca frita Macarrão cacioe pepe Farofa de ovos Ovo Soja Cogumelo Mel"
         },
         {
           "label": "Acompanhamento",
