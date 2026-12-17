@@ -1,7 +1,7 @@
 {
   "campus": "executivo",
   "campus_name": "Restaurante Executivo",
-  "generated_at": "2026-12-16T01:00:25-03:00",
+  "generated_at": "2026-12-17T12:31:03-03:00",
   "meals_order": [
     "principal"
   ],
@@ -10,8 +10,8 @@
   },
   "sources": [
     {
-      "file": "executivo-SEMANA-01-14-12-A-18-12-2.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-01-14-12-A-18-12-2.pdf"
+      "file": "executivo-SEMANA-01-14-12-A-18-12-3.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/SEMANA-01-14-12-A-18-12-3.pdf"
     }
   ],
   "days": {
@@ -95,7 +95,7 @@
         },
         {
           "label": "Prato Principal",
-          "value": "Filé de peixe ao molho de castanha Frango grelhado Torta de legumes com soja gratinada Soja xadrez Amendoim Crustáceo"
+          "value": "Filé de peixe ao molho de castanha Frango grelhado Bife de soja ao sugo gratinado Soja xadrez Amendoim Crustáceo"
         },
         {
           "label": "Guarnição",

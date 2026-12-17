@@ -1,7 +1,7 @@
 {
   "campus": "darcy",
   "campus_name": "Darcy Ribeiro",
-  "generated_at": "2026-12-16T16:13:43-03:00",
+  "generated_at": "2026-12-17T12:30:58-03:00",
   "meals_order": [
     "cafe",
     "almoco",
@@ -14,8 +14,8 @@
   },
   "sources": [
     {
-      "file": "darcy-Darcy-Ribeiro-Semana-01-14-12-a-20-12-8.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-01-14-12-a-20-12-8.pdf"
+      "file": "darcy-Darcy-Ribeiro-Semana-01-14-12-a-20-12-9.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-01-14-12-a-20-12-9.pdf"
     }
   ],
   "days": {
@@ -514,6 +514,10 @@
           "value": "Pão francês ou Pão careca ou Pão integral"
         },
         {
+          "label": "Opção Extra",
+          "value": "Presunto"
+        },
+        {
           "label": "Gordura",
           "value": "Manteiga ou Creme Vegetal"
         },
@@ -643,7 +647,7 @@
         },
         {
           "label": "Complemento Ovolactovegetariano",
-          "value": "Pasta de ricota"
+          "value": "Queijo muçarela"
         },
         {
           "label": "Complemento Vegetariano Estrito",
@@ -763,7 +767,7 @@
         },
         {
           "label": "Complemento Padrão",
-          "value": "Bebida láctea"
+          "value": "Iogurte Natural"
         },
         {
           "label": "Complemento Ovolactovegetariano",
