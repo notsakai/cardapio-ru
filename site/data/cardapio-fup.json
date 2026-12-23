@@ -1,7 +1,7 @@
 {
   "campus": "fup",
   "campus_name": "Planaltina (FUP)",
-  "generated_at": "2026-12-21T15:27:02-03:00",
+  "generated_at": "2026-12-23T17:28:49-03:00",
   "meals_order": [
     "cafe",
     "almoco",
@@ -14,8 +14,8 @@
   },
   "sources": [
     {
-      "file": "fup-Planaltina-Semana-02-21-12-a-27-12.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Planaltina-Semana-02-21-12-a-27-12.pdf"
+      "file": "fup-Planaltina-Semana-02-21-12-a-27-12-3.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Planaltina-Semana-02-21-12-a-27-12-3.pdf"
     }
   ],
   "days": {
@@ -495,7 +495,7 @@
         },
         {
           "label": "Sobremesa",
-          "value": "Surpresa de uva / OPÇÃO: Fruta"
+          "value": "Mousse de Sonho de Valsa / OPÇÃO: Fruta"
         },
         {
           "label": "Bebida (Refresco de)",
