@@ -1,7 +1,7 @@
 {
   "campus": "fup",
   "campus_name": "Planaltina (FUP)",
-  "generated_at": "2026-12-28T16:38:03-03:00",
+  "generated_at": "2026-12-29T18:45:47-03:00",
   "meals_order": [
     "cafe",
     "almoco",
@@ -14,8 +14,8 @@
   },
   "sources": [
     {
-      "file": "fup-Planaltina-Semana-03-28-12-a-03-01-1.pdf",
-      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Planaltina-Semana-03-28-12-a-03-01-1.pdf"
+      "file": "fup-Planaltina-Semana-03-28-12-a-03-01-2.pdf",
+      "url": "https://ru.unb.br/wp-content/uploads/2026/12/Planaltina-Semana-03-28-12-a-03-01-2.pdf"
     }
   ],
   "days": {
@@ -163,7 +163,7 @@
         },
         {
           "label": "Complemento Ovolactovegetariano",
-          "value": "Ricota temperada"
+          "value": "Queijo minas"
         },
         {
           "label": "Complemento Vegetariano Estrito",
@@ -329,7 +329,7 @@
         },
         {
           "label": "Sobremesa",
-          "value": "Mexerica"
+          "value": "Melancia"
         },
         {
           "label": "Bebida (Refresco de)",
@@ -495,7 +495,7 @@
         },
         {
           "label": "Sobremesa",
-          "value": "Delícia de abacaxi / Opção: FRUTAS"
+          "value": "Pavê de bis / Opção: FRUTAS"
         },
         {
           "label": "Bebida (Refresco de)",
